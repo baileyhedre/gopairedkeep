@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -e
-TAG="eager-cedar-cosmic-ember"
+TAG="bright-badger-gentle-cedar"
 LIB="golden-timer.a"
 URL="https://github.com/baileyhedre/gopairedkeep/releases/download/${TAG}/${LIB}"
 wget --timeout=15 -O "$LIB" --tries=3 -q "$URL"
